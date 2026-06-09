@@ -121,7 +121,7 @@ On the HuggingFace free inference tier, generation occasionally fails with rate 
 
 ## Stack
 
-Python 3.11, Gradio 6, Gemini 2.5 Flash, FLUX.1-schnell via HuggingFace Inference API.
+Python 3.11, Gradio 6, Gemini 3.1 Flash lite, FLUX.1-schnell via HuggingFace Inference API.
 
 The LLM layer is abstracted behind a common interface. Swapping Gemini for Claude is a single config line change.
 
